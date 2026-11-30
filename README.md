@@ -1,6 +1,6 @@
 # Felix Andersson
 
-Senior Fullstack Engineer in Montevideo, Uruguay. Now the whole stack at Clayful, a student mental-health platform: Rails and Node services, Firebase and a Capacitor app. Before that, five years on Cisco's Magnetic design system and the Meraki Dashboard.
+Senior Fullstack Engineer in Uruguay. Now the whole stack at Clayful, a student mental-health platform: Rails and Node services, Firebase and a Capacitor app. Before that, five years on Cisco's Magnetic design system and the Meraki Dashboard.
 
 Case studies and résumé: **[felix.medanolabs.com](https://felix.medanolabs.com/)**
 
